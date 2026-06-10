@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Reetam Tyata - 3D Animation Projects and Works">
+    <title>Portfolio - Reetam Tyata</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio-styles.css">
+</head>
+
+<body class="portfolio-page">
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <nav class="nav" role="navigation">
+        <ul class="nav-list">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link" aria-label="Home">
+                    <i class='bx bx-home-alt'></i>
+                    <span class="nav-tooltip">Home</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="about.html" class="nav-link" aria-label="About">
+                    <i class='bx bx-user'></i>
+                    <span class="nav-tooltip">About</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="skills.html" class="nav-link" aria-label="Skills">
+                    <i class='bx bx-code-alt'></i>
+                    <span class="nav-tooltip">Skills</span>
+                </a>
+            </li>
+            <li class="nav-item active">
+                <a href="portfolio.html" class="nav-link" aria-label="Portfolio">
+                    <i class='bx bx-briefcase'></i>
+                    <span class="nav-tooltip">Portfolio</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="contact.html" class="nav-link" aria-label="Contact">
+                    <i class='bx bx-envelope'></i>
+                    <span class="nav-tooltip">Contact</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="container portfolio-container">
+        <header class="page-header fade-in-up">
+            <h1 class="page-title">My <span class="highlight">Portfolio</span></h1>
+            <p class="page-subtitle">A showcase of my creative work and projects</p>
+        </header>
+
+        <section class="portfolio-grid">
+            <!-- Project 1 -->
+            <article class="project-card fade-in-up delay-1" data-href="Jhorle.html">
+                <div class="project-image">
+                    <img src="images/Portfolio/Jhorle_Lapha.png" 
+                         alt="Jhorle Lapha Project" 
+                         loading="lazy"
+                         onerror="this.src='https://placehold.co/800x600/0ea5e9/ffffff?text=Jhorle+Lapha'">
+                    <div class="project-overlay">
+                        <a href="Jhorle.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">Animation</span>
+                        <span class="tag">Cultural</span>
+                        <span class="tag">Feature Film</span>
+                    </div>
+                    <h2 class="project-title">Jhorle Lapha</h2>
+                    <p class="project-description">
+                        A 40-minute feature film highlighting the culture of the Magar community, 
+                        showcasing their unique language, traditional attire, and customs.
+                    </p>
+                    <div class="project-meta">
+                        <span><i class='bx bx-time-five'></i> 40 minutes</span>
+                        <span><i class='bx bx-category'></i> Cultural</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card fade-in-up delay-2" data-href="Fat.html">
+                <div class="project-image">
+                    <img src="images/Portfolio/4K_Woman_fat_seethrough_front.png" 
+                         alt="Gym Advertisement Render" 
+                         loading="lazy"
+                         onerror="this.src='https://placehold.co/800x600/06b6d4/ffffff?text=Gym+Ad+Render'">
+                    <div class="project-overlay">
+                        <a href="Fat.html" class="btn btn-primary">View Images</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">3D Render</span>
+                        <span class="tag">Medical</span>
+                        <span class="tag">Advertisement</span>
+                    </div>
+                    <h2 class="project-title">Gym Advertisement Render</h2>
+                    <p class="project-description">
+                        Photorealistic 3D renders visualizing fat development in the human body 
+                        for fitness and health awareness campaigns.
+                    </p>
+                    <div class="project-meta">
+                        <span><i class='bx bx-image'></i> 4K Renders</span>
+                        <span><i class='bx bx-category'></i> Medical</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card fade-in-up delay-3" data-href="#">
+                <div class="project-image">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                title="Motion Graphics Reel" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">Motion Graphics</span>
+                        <span class="tag">After Effects</span>
+                        <span class="tag">VFX</span>
+                    </div>
+                    <h2 class="project-title">Motion Graphics Reel</h2>
+                    <p class="project-description">
+                        A compilation showcasing skills in visual effects, typography animation, 
+                        and commercial ad creation with complex compositions.
+                    </p>
+                    <div class="project-meta">
+                        <span><i class='bx bx-video'></i> Show Reel</span>
+                        <span><i class='bx bx-category'></i> Motion</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card fade-in-up delay-4" data-href="#">
+                <div class="project-image">
+                    <img src="https://placehold.co/800x600/7c3aed/ffffff?text=Game+Assets" 
+                         alt="Game Asset Pack" 
+                         loading="lazy">
+                    <div class="project-overlay">
+                        <a href="#" class="btn btn-primary">Explore Pack</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">Game Dev</span>
+                        <span class="tag">3D Models</span>
+                        <span class="tag">Unreal Engine</span>
+                    </div>
+                    <h2 class="project-title">Game Asset Pack</h2>
+                    <p class="project-description">
+                        Low-poly game assets including characters and props, optimized for 
+                        Unreal Engine with full pipeline from modeling to texturing.
+                    </p>
+                    <div class="project-meta">
+                        <span><i class='bx bx-cube'></i> 50+ Assets</span>
+                        <span><i class='bx bx-category'></i> Gaming</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="project-card fade-in-up delay-5" data-href="#">
+                <div class="project-image">
+                    <img src="https://placehold.co/800x600/f59e0b/ffffff?text=Character+Animation" 
+                         alt="Character Animation Demo" 
+                         loading="lazy">
+                    <div class="project-overlay">
+                        <a href="#" class="btn btn-primary">Watch Demo</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">Character</span>
+                        <span class="tag">Maya</span>
+                        <span class="tag">Rigging</span>
+                    </div>
+                    <h2 class="project-title">Character Animation Demo</h2>
+                    <p class="project-description">
+                        Full character animation pipeline demonstration including rigging, 
+                        skinning, and complex animation sequences.
+                    </p>
+                    <div class="project-meta">
+                        <span><i class='bx bx-movie'></i> Animation</span>
+                        <span><i class='bx bx-category'></i> Character</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article class="project-card fade-in-up delay-6" data-href="#">
+                <div class="project-image">
+                    <img src="https://placehold.co/800x600/10b981/ffffff?text=Product+Visualization" 
+                         alt="Product Visualization" 
+                         loading="lazy">
+                    <div class="project-overlay">
+                        <a href="#" class="btn btn-primary">View Gallery</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">Product</span>
+                        <span class="tag">Cinema 4D</span>
+                        <span class="tag">Commercial</span>
+                    </div>
+                    <h2 class="project-title">Product Visualization</h2>
+                    <p class="project-description">
+                        High-end product renders for e-commerce and marketing, 
+                        featuring photorealistic materials and lighting.
+                    </p>
+                    <div class="project-meta">
+                        <span><i class='bx bx-package'></i> Products</span>
+                        <span><i class='bx bx-category'></i> Commercial</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
